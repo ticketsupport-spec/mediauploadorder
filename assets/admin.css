@@ -1,0 +1,46 @@
+.omu-wrap {
+	max-width: 900px;
+}
+
+.omu-drop-zone {
+	background: #fff;
+	border: 2px dashed #8c8f94;
+	padding: 24px;
+}
+
+.omu-drop-zone label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.omu-queue li {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	margin: 8px 0 8px 2em;
+	padding: 10px;
+}
+
+.omu-name,
+.omu-status {
+	display: block;
+	overflow-wrap: anywhere;
+}
+
+.omu-name {
+	font-weight: 600;
+}
+
+.omu-status {
+	margin: 4px 0 8px;
+}
+
+.omu-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 5px;
+}
+
+#omu-message:empty {
+	display: none;
+}
